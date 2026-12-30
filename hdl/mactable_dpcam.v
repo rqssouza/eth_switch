@@ -229,7 +229,7 @@ end
 /* Set */
 always @(posedge clk) begin
 	if (rst == 1'b1) begin
-		active = {KEY_WIDTH{1'b0}};
+		active <= {KEY_WIDTH{1'b0}};
 	end else begin
 		if (set_valid == 1'b1) begin
 			for (i = 0; i < 2**ADDR_WIDTH; i = i + 1) begin

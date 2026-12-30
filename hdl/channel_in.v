@@ -502,7 +502,7 @@ end
 
 generate if (CRC_CHECK) begin
 	frame_fcs #(
-		.DATA_WIDTH(8),
+		// .DATA_WIDTH(8),
 		.OUTPUT_REG(1),
 		.REFIN(1),
 		.REFOUT(1),
